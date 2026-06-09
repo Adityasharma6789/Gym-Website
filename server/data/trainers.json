@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Vikram Rathore",
+    "specialization": "Strength & Conditioning",
+    "experience": 8,
+    "image": "/images/trainer1.jpg",
+    "rating": 4.9,
+    "socialLinks": {
+      "instagram": "@vikram_rathore",
+      "twitter": "@vikramr",
+      "facebook": "vikram.rathore.strength"
+    },
+    "bio": "Former national weightlifter and strength coach. Specialist in powerlifting, muscle hypertrophy, and building core strength."
+  },
+  {
+    "name": "Anjali Sharma",
+    "specialization": "Yoga & Pilates",
+    "experience": 6,
+    "image": "/images/trainer2.jpg",
+    "rating": 4.8,
+    "socialLinks": {
+      "instagram": "@anjali_yoga",
+      "twitter": "@anjalis",
+      "facebook": "anjali.sharma.yoga"
+    },
+    "bio": "Certified yoga instructor from Rishikesh. Expert in Ashtanga Vinyasa, posture correction, meditation, and active flexibility."
+  },
+  {
+    "name": "Kabir Singh",
+    "specialization": "CrossFit & HIIT",
+    "experience": 7,
+    "image": "/images/trainer3.jpg",
+    "rating": 4.9,
+    "socialLinks": {
+      "instagram": "@kabir_crossfit",
+      "twitter": "@kabirs",
+      "facebook": "kabir.singh.fit"
+    },
+    "bio": "High-intensity circuit trainer and certified CrossFit L2 coach. Specialist in functional movements, agility, and cardiovascular conditioning."
+  },
+  {
+    "name": "Priya Patel",
+    "specialization": "Boxing & Cardio",
+    "experience": 5,
+    "image": "/images/trainer4.jpg",
+    "rating": 4.7,
+    "socialLinks": {
+      "instagram": "@priya_boxfit",
+      "twitter": "@priyap",
+      "facebook": "priya.patel.boxing"
+    },
+    "bio": "Professional boxing coach and national-level pugilist. Specialist in speed drills, heavy bag training, and high-energy cardiovascular burn."
+  }
+]

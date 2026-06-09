@@ -1,0 +1,220 @@
+.pricing-page {
+  width: 100%;
+}
+
+.pricing-header {
+  padding-top: calc(var(--nav-height) + 4rem);
+  background: linear-gradient(rgba(var(--bg-primary-rgb), 0.8), rgba(var(--bg-primary-rgb), 1)),
+              radial-gradient(circle at 50% 0%, rgba(var(--accent-primary-rgb), 0.12) 0%, transparent 60%);
+}
+
+.pricing-header .section-subtitle {
+  font-size: 1.2rem;
+  letter-spacing: 0.25em;
+  margin-bottom: 1rem;
+}
+
+.pricing-header .section-desc {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.plans-section {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Monthly / Yearly Toggle Switch */
+.toggle-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.toggle-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: var(--transition-fast);
+}
+
+.toggle-label.active {
+  color: var(--text-primary);
+}
+
+.discount-tag {
+  background-color: rgba(57, 255, 20, 0.1);
+  color: var(--accent-secondary);
+  border: 1px solid rgba(57, 255, 20, 0.2);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-left: 0.25rem;
+  vertical-align: middle;
+}
+
+.toggle-switch-btn {
+  width: 60px;
+  height: 30px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-full);
+  position: relative;
+  cursor: pointer;
+  outline: none;
+}
+
+.toggle-slider {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  background-color: var(--accent-primary);
+  border-radius: 50%;
+  transition: var(--transition-smooth);
+  box-shadow: var(--shadow-sm);
+}
+
+.toggle-switch-btn.yearly .toggle-slider {
+  transform: translateX(30px);
+}
+
+/* Plan Cards */
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.popular-card {
+  border-color: var(--accent-primary);
+  box-shadow: 0 4px 30px rgba(255, 78, 0, 0.05);
+}
+
+.popular-tag {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--accent-primary);
+  color: #ffffff;
+  padding: 0.25rem 1rem;
+  border-radius: var(--border-radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--glow-orange);
+}
+
+.plan-card-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.plan-name-title {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.plan-tagline {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.plan-price-block {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.dollar-sign {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+  color: var(--text-primary);
+}
+
+.price-number {
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.billing-frequency {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  align-self: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.billed-yearly-info {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--accent-secondary);
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+/* Features List */
+.plan-features {
+  margin-bottom: 2.5rem;
+}
+
+.plan-features ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.feature-check-icon {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.plan-card.popular-card .feature-check-icon {
+  color: var(--accent-secondary);
+}
+
+.plan-action-area {
+  margin-top: auto;
+}
+
+.current-plan-banner {
+  background: rgba(57, 255, 20, 0.15);
+  border: 1px solid var(--accent-secondary);
+  color: var(--accent-secondary);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.875rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  box-shadow: var(--glow-green);
+}
+
+.mt-3 {
+  margin-top: 0.75rem;
+}

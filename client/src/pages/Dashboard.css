@@ -1,0 +1,320 @@
+.dashboard-page {
+  width: 100%;
+}
+
+.dashboard-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background-color: var(--bg-primary);
+  color: var(--text-secondary);
+}
+
+/* Header bar */
+.dashboard-header-section {
+  padding-top: calc(var(--nav-height) + 4rem);
+  background: linear-gradient(rgba(var(--bg-primary-rgb), 0.8), rgba(var(--bg-primary-rgb), 1)),
+              radial-gradient(circle at 10% 20%, rgba(var(--accent-primary-rgb), 0.1) 0%, transparent 60%);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dashboard-header-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+.joined-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.joined-badge span {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Main Grid Panels */
+.dashboard-grid-section {
+  background-color: var(--bg-secondary);
+  padding: 4rem 0;
+}
+
+.dashboard-panels-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .dashboard-panels-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dashboard-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1rem;
+}
+
+.panel-header h3 {
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  letter-spacing: 0.02em;
+}
+
+/* Membership details card styling */
+.membership-active-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.plan-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.active-badge {
+  background-color: rgba(57, 255, 20, 0.1);
+  color: var(--accent-secondary);
+  border: 1px solid rgba(57, 255, 20, 0.2);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: var(--glow-green);
+}
+
+.plan-period {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pricing-stat {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.pricing-stat span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.days-left-tracker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tracker-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background-color: rgba(var(--text-primary-rgb), 0.05);
+  border-radius: var(--border-radius-full);
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  border-radius: var(--border-radius-full);
+}
+
+.billing-dates {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.no-plan-banner, .no-trainer-banner {
+  text-align: center;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: var(--text-secondary);
+}
+
+/* Trainer Details Panel */
+.trainer-assigned-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.assigned-coach-profile {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.assigned-coach-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.assigned-coach-profile h4 {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.coach-specialty {
+  color: var(--accent-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.coach-short-bio {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* Goal inputs mini layout */
+.grid-2-mini {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.progress-tracker-form button {
+  margin-top: 1rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.75rem;
+}
+
+/* Workout Logger Widget styling */
+.workout-log-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logger-inputs-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .logger-inputs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.btn-log-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.workout-logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.no-logs-msg {
+  color: var(--text-muted);
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 1.5rem 0;
+}
+
+.workout-log-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(var(--text-primary-rgb), 0.02);
+  border: 1px solid var(--border-color);
+  padding: 0.75rem 1rem;
+  border-radius: var(--border-radius-sm);
+  transition: var(--transition-fast);
+}
+
+.workout-log-item:hover {
+  background-color: rgba(var(--text-primary-rgb), 0.04);
+  border-color: rgba(var(--text-primary-rgb), 0.08);
+}
+
+.log-item-details h4 {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.log-item-details p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.log-date {
+  color: var(--text-muted);
+}
+
+.btn-delete-log {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: var(--border-radius-sm);
+  transition: var(--transition-fast);
+}
+
+.btn-delete-log:hover {
+  color: var(--accent-primary);
+  background-color: rgba(255, 78, 0, 0.05);
+}

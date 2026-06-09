@@ -1,0 +1,118 @@
+.contact-page {
+  width: 100%;
+}
+
+.contact-header {
+  padding-top: calc(var(--nav-height) + 4rem);
+  background: linear-gradient(rgba(var(--bg-primary-rgb), 0.8), rgba(var(--bg-primary-rgb), 1)),
+              radial-gradient(circle at 10% 80%, rgba(var(--accent-primary-rgb), 0.1) 0%, transparent 60%);
+}
+
+.contact-header .section-subtitle {
+  font-size: 1.2rem;
+  letter-spacing: 0.25em;
+  margin-bottom: 1rem;
+}
+
+.contact-header .section-desc {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-details-section {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.contact-info-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-desc {
+  color: var(--text-secondary);
+  margin-bottom: 2.5rem;
+}
+
+.contact-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+}
+
+.detail-icon {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 8px rgba(255, 78, 0, 0.3));
+}
+
+.contact-detail-card h4 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.contact-detail-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.contact-form-card {
+  padding: 3rem;
+}
+
+.contact-form-card h3 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+.text-area {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Success Banner inside Contact Form Card */
+.contact-success-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.success-icon-container {
+  width: 70px;
+  height: 70px;
+  background-color: rgba(57, 255, 20, 0.1);
+  border: 1px solid var(--accent-secondary);
+  color: var(--accent-secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--glow-green);
+}
+
+.contact-success-banner h4 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.contact-success-banner p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  max-width: 320px;
+  line-height: 1.6;
+}
